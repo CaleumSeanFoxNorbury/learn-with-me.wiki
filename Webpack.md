@@ -27,7 +27,12 @@ After, our `package.json` file should look similar to below.
 
 After we have webpack installed, we will need to create a config file within the root of our application where it will store all sttings for running and loading our app the way we want it too.
 
-// todo ... add file structure and file name for config file.
+```
+├── src
+│  
+│   
+├── webpack.config.js
+```
 
 ## Populating Webpack config
 
