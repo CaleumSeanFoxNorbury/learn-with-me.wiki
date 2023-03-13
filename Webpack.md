@@ -1,11 +1,17 @@
-# Webpack
+# Frontend (Client-Side)
+
+## Webpack
 
 Webpack allows use to inialisae and run our application how we want it too instead of sticking with frameworks default setup. This way, we are able to load our own libraries and loaders and run the application in a way we want too. 
 
 Creating a reat application sets our default structures for our application. However by default, react places our `index.html` file within the public folder where its accessable to the public. We are wanting to remove this folder all together as this could be a huge secuirty risks.
 
 
-## Setting Up Webpack
+### Setting Up Webpack
+
+```
+    // todo ...
+```
 
 ### Installation
 
@@ -34,10 +40,12 @@ After we have webpack installed, we will need to create a config file within the
 ├── webpack.config.js
 ```
 
-## Populating Webpack config
+### Populating Webpack config
 
-// todo
+```
+    // todo ...
+```
 
-## Ref
+## References 
 
 FreeCodeCamp https://www.freecodecamp.org/news/learn-webpack-for-react-a36d4cac5060/ [2023]
