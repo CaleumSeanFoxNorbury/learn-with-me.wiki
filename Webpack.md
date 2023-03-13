@@ -37,3 +37,7 @@ After we have webpack installed, we will need to create a config file within the
 ## Populating Webpack config
 
 // todo
+
+## Ref
+
+FreeCodeCamp https://www.freecodecamp.org/news/learn-webpack-for-react-a36d4cac5060/ [2023]
