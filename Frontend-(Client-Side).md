@@ -1,10 +1,12 @@
-# Frontend (Client-Side)
+# Introduction
 
-## Webpack
+Documentation for learning all aspects around the React application for `learn-with-me`.
 
-Webpack allows use to inialisae and run our application how we want it too instead of sticking with frameworks default setup. This way, we are able to load our own libraries and loaders and run the application in a way we want too. 
+# Webpack
 
-Creating a reat application sets our default structures for our application. However by default, react places our `index.html` file within the public folder where its accessable to the public. We are wanting to remove this folder all together as this could be a huge secuirty risks.
+Webpack allows use to initialise and run our application how we want it too instead of sticking with frameworks default setup. This way, we are able to load our own libraries and loaders and run the application in a way we want too. 
+
+Creating a React application sets our default structures for our application. However by default, react places our `index.html` file within the public folder where its accessible to the public. We are wanting to remove this folder all together as this could be a huge secuirty risks.
 
 
 ### Setting Up Webpack
